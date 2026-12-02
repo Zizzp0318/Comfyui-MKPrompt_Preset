@@ -1,0 +1,11 @@
+[project]
+name = "comfyui-mkprompt-preset"
+version = "0.1.0"
+description = "MK-提示词预设图库：提示词文本框 + 图片化预设库面板"
+license = "MIT"
+requires-python = ">=3.10"
+# 无需额外依赖：上传图转 WebP 用的 Pillow 是 ComfyUI 本体自带
+
+[tool.comfy]
+PublisherId = "mknode"
+DisplayName = "Comfyui-MKPrompt_Preset"
